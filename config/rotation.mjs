@@ -18,12 +18,14 @@ export const ROTATION = [
   { asset: "BNB",  amount: "1" },
   { asset: "USDC", amount: "100" },
   { asset: "TRX",  amount: "10000" },
-  // Six wave-1 long-tail entries (owner decision 2026-11-04, MP-IMP-013)
+  // Six wave-1 long-tail entries (MP-IMP-013) — order per the accepted plan table
+  // (marketing/content-plan.md §2 rows 10-15, DOGE, ADA, AVAX, LINK, NOT, PEPE);
+  // corrected 2026-12-03 against the order shipped in 89512ee.
   { asset: "DOGE", amount: "500" },
-  { asset: "NOT",  amount: "50000" },
   { asset: "ADA",  amount: "100" },
-  { asset: "LINK", amount: "10" },
   { asset: "AVAX", amount: "2" },
+  { asset: "LINK", amount: "10" },
+  { asset: "NOT",  amount: "50000" },
   { asset: "PEPE", amount: "5000000" },
 ];
 
